@@ -465,7 +465,7 @@ function parseCSVLine(line) {
   return res;
 }
 
-function openSyncModal(){if(!isDirector){alert('المزامنة متاحة للإدارة فقط بعد إدخال الرمز 2026.');return;} const m=document.getElementById('syncModal');if(m){m.classList.add('is-open');m.style.display='flex';}}
+function openSyncModal(){if(!isDirector){alert('المزامنة متاحة للإدارة فقط .');return;} const m=document.getElementById('syncModal');if(m){m.classList.add('is-open');m.style.display='flex';}}
 function closeSyncModal(){const m=document.getElementById('syncModal');if(m){m.classList.remove('is-open');m.style.display='none';}}
 async function syncFromGoogleSheets() {
   if(!isDirector){const st=document.getElementById('gsStatus');if(st){st.style.color='#7F1D1D';st.textContent='المزامنة متاحة للإدارة فقط بعد إدخال الرمز 2026.';}return;}
