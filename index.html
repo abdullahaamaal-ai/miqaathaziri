@@ -481,6 +481,7 @@ function parseCSVLine(line) {
 }
 
 async function syncFromGoogleSheets() {
+  if (!isDirector) { const st=document.getElementById('gsStatus'); if(st){st.style.color='#7F1D1D';st.textContent='المزامنة متاحة للإدارة فقط بعد إدخال الرمز 2026.';} return; }
   const inp = document.getElementById('gsCsvUrl');
   const st = document.getElementById('gsStatus');
   const url = (inp && inp.value || '').trim();
